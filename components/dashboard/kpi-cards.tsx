@@ -79,7 +79,7 @@ export function KPICards() {
             <p className="text-2xl font-semibold text-foreground">{kpi.value}</p>
 
             {(kpi.subLine1 || kpi.subLine2) && (
-                <div className="mt-1 text-xs text-muted-foreground space-y-0.5">
+                <div className="mt-1 text-sm text-muted-foreground space-y-0.5">
             {kpi.subLine1 && <p>{kpi.subLine1}</p>}
             {kpi.subLine2 && <p>{kpi.subLine2}</p>}
             </div>
