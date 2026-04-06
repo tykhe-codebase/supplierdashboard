@@ -7,7 +7,7 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'PriceWing - Flight Supplier Pricing Intelligence',
+  title: 'OJi - Flight Supplier Pricing Intelligence',
   description: 'B2B pricing intelligence dashboard for flight suppliers',
   generator: 'v0.app',
   icons: {
@@ -31,14 +31,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode
-}>) {
+}) {
   return (
     <html lang="en">
       <body className="font-sans antialiased">
         {children}
-        <Analytics />
       </body>
     </html>
   )

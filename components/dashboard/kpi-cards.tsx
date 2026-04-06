@@ -11,7 +11,7 @@ const kpis = [
     change: "+12%",
     trend: "up",
     icon: Target,
-    description: "vs yesterday",
+    //description: "vs yesterday",
   },
   {
     title: "Win Rate Today",
@@ -21,7 +21,7 @@ const kpis = [
     change: "+3.2%",
     trend: "up",
     icon: Trophy,
-    description: "based on participated",
+    //description: "based on participated",
   },
   {
     title: "Bids Lost Today",
@@ -31,7 +31,7 @@ const kpis = [
     change: "-₹45",
     trend: "down",
     icon: IndianRupee,
-    description: "improving",
+    //description: "improving",
   },
   {
     title: "Potential Bids Tomorrow",
@@ -39,7 +39,7 @@ const kpis = [
     change: "this week",
     trend: "neutral",
     icon: RefreshCw,
-    description: "actionable opportunities",
+    //description: "actionable opportunities",
   },
 ]
 
@@ -79,7 +79,7 @@ export function KPICards() {
             <p className="text-2xl font-semibold text-foreground">{kpi.value}</p>
 
             {(kpi.subLine1 || kpi.subLine2) && (
-                <div className="mt-1 text-xl text-muted-foreground space-y-0.5">
+                <div className="mt-1 text-xs text-muted-foreground space-y-0.5">
             {kpi.subLine1 && <p>{kpi.subLine1}</p>}
             {kpi.subLine2 && <p>{kpi.subLine2}</p>}
             </div>
@@ -87,7 +87,7 @@ export function KPICards() {
             </div>
               
             </div>
-            <p className="mt-3 text-xs text-muted-foreground">{kpi.description}</p>
+            {/* <p className="mt-3 text-xs text-muted-foreground">{kpi.description}</p> */}
           </CardContent>
         </Card>
       ))}

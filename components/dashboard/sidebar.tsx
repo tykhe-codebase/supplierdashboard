@@ -29,7 +29,7 @@ export function Sidebar() {
       <div className="flex h-16 items-center gap-2 border-b border-sidebar-border px-4">
         <div className="flex items-center">
           <img
-            src="/logos/oji_logo.png"
+            src="logos/oji_logo.png"
             alt="OJi"
             className="h-10 w-auto object-contain"
           />
